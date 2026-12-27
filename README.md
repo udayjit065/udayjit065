@@ -11,9 +11,7 @@ Currently an intern at FirstClub, working on catalog automation. Before that, fu
 - **[VYUGen](https://vyu-gen.vercel.app/home)**: semantic search for academic questions.
 - **[Vocalize](https://github.com/udayjit065/Vocalize)**: records you speaking and scores your fluency and pace.
 
-## Problems I'm working on
-
-Five AI projects, all at an early stage. The repos are private for now.
+## Problems I'm working on 
 
 - **Calls that mix Hindi and English**: a voice agent for payment reminders that follows both.
 - **Knowing when an AI agent gets worse**: a tool that replays test conversations after every change.
