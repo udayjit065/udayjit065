@@ -1,19 +1,16 @@
 # Udayjit
 
-Full Stack AI Engineer at [360labs.ai](https://360labs.ai). I build production applications that combine machine learning, real-time processing, and scalable backend systems.
+Software engineer in Bengaluru. I build web apps and the backends behind them.
 
-**Focus:** applied ML · retrieval and search · speech and language processing · real-time infrastructure
-
-**Stack:** model training · NLP and embeddings · inference pipelines · REST APIs · real-time communication · deployment
+Currently an intern at FirstClub, working on catalog automation. Before that, full-stack AI engineer at 360Labs.
 
 ## Projects
 
-**[VYUGEN](https://vyu-gen.vercel.app/home)** – Semantic search over structured academic question datasets, using text embeddings, similarity ranking, and topic filtering.
+- **[Paddle Up](https://udayjit.vercel.app/paddle-up/)**: a T20 auction game for the browser. Bid for players, pick an eleven, play a season.
+- **[FlexFlora](https://udayjit.vercel.app/flexflora/)**: book a gardener in Bengaluru. Three apps, for customers, gardeners and the ops team.
+- **[VYUGen](https://vyu-gen.vercel.app/home)**: semantic search for academic questions.
+- **[Vocalize](https://github.com/udayjit065/Vocalize)**: records you speaking and scores your fluency and pace.
 
-**[Voclize](https://voclize-demo.vercel.app/)** – Real-time speech fluency analysis: speaking rate, pause detection, filler word tracking, and session scoring.
+**Tools:** Python, FastAPI, TypeScript, React, Node.js, PostgreSQL, Firebase, Docker
 
-*Demos run under limited compute and API quotas.*
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/udayjit/) · [Email](mailto:Udayjit065@gmail.com)
+[Portfolio](https://udayjit.vercel.app) · [LinkedIn](https://www.linkedin.com/in/udayjit/) · [Email](mailto:udayjit065@gmail.com)
